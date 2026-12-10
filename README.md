@@ -43,7 +43,7 @@
 
 ---
 
-## 🌟 Key Features & Functional Modules
+##  Key Features & Functional Modules
 
 The application delivers 8 enterprise workspace views designed with a soft, warm neutral enterprise aesthetic inspired by modern productivity dashboards (soft beige `#F9F8F5`, pastel indicator cards, and subtle micro-interactions):
 
@@ -104,7 +104,7 @@ The application delivers 8 enterprise workspace views designed with a soft, warm
 
 ---
 
-## 🔌 How to Connect PC 1 to PC 2
+##  How to Connect PC 1 to PC 2
 
 PC 1 is designed to transmit sanitized telemetry payloads to the PC 2 SaaS Platform over real HTTP.
 
@@ -188,7 +188,7 @@ When PC 2 accepts the payload, it returns a 200/202 status with a signed receipt
 
 ---
 
-## 🚀 Getting Started & Running the Project
+##  Getting Started & Running the Project
 
 ### Option A: Instant Run (Zero Dependencies)
 You can run the entire interactive dashboard immediately with no npm installation required:

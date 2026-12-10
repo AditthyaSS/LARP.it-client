@@ -231,7 +231,7 @@ If you wish to run the full modular TypeScript React development environment wit
 
 ---
 
-## 🎨 Enterprise Motion & Micro-Interactions
+##  Enterprise Motion & Micro-Interactions
 
 The application features a restrained, high-precision motion system configured in `src/index.css`:
 
@@ -244,7 +244,7 @@ The application features a restrained, high-precision motion system configured i
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 Customer_Env_Frontend/
@@ -284,7 +284,7 @@ Customer_Env_Frontend/
 
 ---
 
-## 🔒 Security & Privacy Assertions
+##  Security & Privacy Assertions
 
 1. **Client-Side Simulation**: All raw telemetry, infrastructure logs, and privacy decisions in this frontend are deterministic simulations for hackathon evaluation.
 2. **Never Transmits Raw Secrets**: Passwords, Bearer tokens, unrestricted emails, and core memory dumps are scrubbed or quarantined client-side before any HTTP request is dispatched.

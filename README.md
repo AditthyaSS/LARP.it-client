@@ -1,4 +1,5 @@
-# LARP.it · PC 1 Customer Environment
+# LARP.it   · Privacy-First Observability & Intelligence  ·
+PC 1 Customer Environment
 
 > **Privacy-First AIOps Observability & Local Telemetry Gateway**  
 > *Customer-Side Boundary Simulation · Enterprise Production Tenant*

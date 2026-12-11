@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 Executive Overview
+##  Executive Overview
 
 **LARP.it PC 1** represents the customer's on-premises / private-cloud environment in the LARP.it AIOps architecture. It functions as a local privacy gateway and telemetry buffer that guarantees sensitive customer infrastructure data, credentials, and unrestricted identifiers **never cross the trust boundary**.
 
